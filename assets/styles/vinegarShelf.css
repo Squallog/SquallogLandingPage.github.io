@@ -45,6 +45,10 @@ iframe {
     aspect-ratio: 16/9;
 }
 
+tbody tr:nth-of-type(2n-1) {
+    background-color: antiquewhite;
+}
+
 tr {
     text-align: left;
 }
