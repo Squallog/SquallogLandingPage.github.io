@@ -49,6 +49,11 @@ tr {
     text-align: left;
 }
 
+td + td {
+    border-left: 1px dashed;
+    padding: 5px;
+}
+
 /* Table cells */
 .rightTxt {
     text-align: right;
