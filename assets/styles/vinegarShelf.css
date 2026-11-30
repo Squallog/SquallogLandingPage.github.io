@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica+SC&display=swap&family=Bungee');
+
+:root {
+    --bgColourA: #54380b;
+    --bgColourB: rgb(122, 75, 50)
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html::before {
+    content: '';
+    overscroll-behavior: none;
+    height: 100%;
+    width: 100%;
+	background-image:
+		  linear-gradient(135deg,#0000 18.75%,var(--bgColourA) 0 31.25%,#0000 0),
+		  repeating-linear-gradient(45deg,var(--bgColourA) -6.25% 6.25%, var(--bgColourB)0 18.75%);
+	background-size: 64px 64px;
+    position: fixed;
+    z-index: -1;
+}
+
+html {
+    background-color: var(--bgColourB);
+    font-family: "IM Fell DW Pica SC";
+    /* Gradient background has unpleasant overscrolling behaviour */
+}
+
+body {
+    width: 80vw;
+    margin: 8px auto 8px auto;
+    background-color: rgb(251, 252, 232);
+}
+
+header, footer, main, table, iframe, #spannerMarquee {
+    width: 100%;
+    margin: 8px auto 8px auto;
+    padding: 5px;
+    /* border: solid black 1px; */
+}
+
+iframe {
+    aspect-ratio: 16/9;
+}
+
+tbody tr:nth-of-type(2n-1) {
+    background-color: antiquewhite;
+}
+
+tr {
+    text-align: left;
+}
+
+td + td {
+    border-left: 1px dashed;
+    padding: 5px;
+}
+
+/* Table cells */
+.rightTxt {
+    text-align: right;
+}
+
+#marqueeContainer {
+    overflow-x: hidden;
+    background-color: rgb(230, 55, 55);
+}
+
+#spannerMarquee {
+    animation: infinite linear marquee 20s;
+    text-align: center;
+    white-space: pre;
+}
+
+/* Headers */
+h1, h2, h3 {
+    font-family: "Bungee";
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(80vw);
+    }
+    to {
+        transform: translateX(-80vw);
+    }
+}
