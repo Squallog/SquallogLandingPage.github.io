@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Faster+One&family=PT+Sans+Narrow:wght@400;700&display=swap');
+
+html::before {
+    box-sizing: border-box;
+    content: '';
+    overscroll-behavior: none;
+    height: 100%;
+    width: 100%;
+    --s: 70px; /* control the size*/
+    --c1: #a5a5a5;
+    --c2: #240880;
+    --_g: #0000 90deg,var(--c1) 0;
+    background: 
+      conic-gradient(from 90deg at 2px 2px,var(--_g)),
+      conic-gradient(from 90deg at 1px 1px,var(--_g)),
+      var(--c2);
+    background-size: var(--s) var(--s), calc(var(--s)/5) calc(var(--s)/5);
+    position: fixed;
+    z-index: -1;
+}
+
+header, main, footer {
+    box-sizing: border-box;
+    background-color: rgb(237, 237, 237);
+    /* border: 2px black solid; */
+    border-radius: 8px;
+    box-shadow: 5px 5px black;
+    padding: 10px;
+    font-family: sans-serif, "PT Sans Narrow";
+}
+
+header {
+    text-align: center;
+}
+
+main {
+    width: 80vw;
+    text-align: justify;
+    margin: 10px auto 10px auto;
+}
+
+table {
+    width: 100%;
+    font-size: 0.9em;
+    background-color: rgb(242, 250, 250);
+}
+
+td, th {
+    padding: 8px;
+}
+
+tr:nth-of-type(2), thead {
+    background-color: rgb(178, 209, 239);
+}
+
+td:nth-of-type(6n), td:nth-of-type(5n), th:nth-of-type(5n), th:nth-of-type(6n) {
+    text-align: right;
+}
+
+h1 {
+    font-family: sans-serif, "Faster One";
+}
